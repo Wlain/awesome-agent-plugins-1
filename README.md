@@ -63,15 +63,56 @@ Agent Plugins is supported by an open Technical Steering Committee including:
 
 The goal is a vendor-neutral ecosystem where developers are not locked into a single AI client or provider.
 
+Launch-compatible clients include ChatGPT/Codex, Cursor, GitHub Copilot, Kiro, and VS Code.
+
 ---
 
 # Ecosystem Resources
 
 ## Specifications
 
-- [Agent Plugins](https://agent-plugins.org)
+- [Agent Plugins](https://agent-plugins.org) — portable package format for Skills and MCP servers
+- [Agent Plugins authoring guide](https://agent-plugins.org/plugin-authors)
+- [Agent Plugins specification repo](https://github.com/agentplugins/agent-plugins-spec)
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io)
 - [AGENTS.md](https://agents.md)
+
+## Compatible Clients
+
+Developer links for marketplace discovery, installation, and authoring. The Agent Plugins spec defines the package format; each client owns install UX and distribution.
+
+### AWS (Kiro / Agent Toolkit)
+
+- **Marketplace:** [Kiro Powers](https://kiro.dev/powers/) · [Powers on GitHub](https://github.com/kirodotdev/powers)
+- **Install:** [Agent Toolkit quick start](https://docs.aws.amazon.com/agent-toolkit/latest/userguide/quick-start.html) · [Plugins install guide](https://docs.aws.amazon.com/agent-toolkit/latest/userguide/plugins.html)
+- **Developer:** [What is Agent Toolkit](https://docs.aws.amazon.com/agent-toolkit/latest/userguide/what-is-agent-toolkit.html) · [Skills](https://docs.aws.amazon.com/agent-toolkit/latest/userguide/skills.html) · [Kiro Powers docs](https://kiro.dev/docs/powers/)
+- **Source:** [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)
+
+### Cursor
+
+- **Marketplace:** [Cursor Marketplace](https://cursor.com/marketplace) · [cursor.directory](https://cursor.directory)
+- **Install:** [Plugins docs](https://cursor.com/docs/plugins) · [Customize](https://cursor.com/docs/customize-cursor)
+- **Developer:** [Plugins reference](https://cursor.com/docs/reference/plugins) · [Publish a plugin](https://cursor.com/marketplace/publish) · [Authoring guide](https://agent-plugins.org/plugin-authors)
+- **Source:** [cursor/plugins](https://github.com/cursor/plugins) · [plugin-template](https://github.com/cursor/plugin-template) · [community-plugins](https://github.com/cursor/community-plugins)
+
+### Microsoft (VS Code / GitHub Copilot)
+
+- **Marketplace:** [github/copilot-plugins](https://github.com/github/copilot-plugins) · [github/awesome-copilot](https://github.com/github/awesome-copilot)
+- **Install:** [Agent plugins in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-plugins) · [Learn: Agent plugins](https://code.visualstudio.com/learn/agents/3-agent-plugins)
+- **Developer:** [Create Copilot CLI plugins](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/plugins-creating) · [Authoring guide](https://agent-plugins.org/plugin-authors)
+
+### OpenAI (ChatGPT / Codex)
+
+- **Marketplace / Install:** [Plugins overview](https://learn.chatgpt.com/docs/plugins) · [CLI plugin commands](https://learn.chatgpt.com/docs/developer-commands?surface=cli)
+- **Developer:** [Build / package plugins](https://developers.openai.com/plugins/build/plugins) · [Authoring guide](https://agent-plugins.org/plugin-authors)
+
+### Vercel
+
+- **Spec:** [Introducing Agent Plugins](https://vercel.com/blog/introducing-agent-plugins) · [1.0.0 changelog](https://vercel.com/changelog/introducing-agent-plugins-1-0-0)
+- **Marketplace:** [Vercel Marketplace](https://vercel.com/marketplace)
+- **Install:** [Vercel Plugin for coding agents](https://vercel.com/docs/agent-resources/vercel-plugin) · [Getting started](https://vercel.com/docs/getting-started-with-vercel)
+- **Developer:** [Agent Plugins guide](https://vercel.com/kb/guide/agent-plugins) · [Marketplace integrations for agents](https://vercel.com/kb/guide/using-coding-agents-to-procure-vercel-marketplace-integrations) · [Authoring guide](https://agent-plugins.org/plugin-authors)
+- **Source:** [vercel/vercel-plugin](https://github.com/vercel/vercel-plugin)
 
 ---
 
